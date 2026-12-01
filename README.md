@@ -10,7 +10,7 @@
 <p align="center">
 <a href="https://sharatpsd.netlify.app/">Portfolio</a> · <a href="https://linkedin.com/in/sharat-acharjya">LinkedIn</a> · <a href="mailto:sharatacharjee6@gmail.com">Email</a>
 </p>
-<p align="center"><img src="https://komarev.com/ghpvc/?username=Sharatpsd&label=Profile%20views&color=101B32&style=flat-square" alt="Profile views" /> <img src="https://img.shields.io/github/followers/Sharatpsd?style=flat-square&logo=github&color=101B32" alt="GitHub followers" /></p>
+
 </td>
 <td width="40%" align="center" valign="middle">
 <img src="assets/portrait.png" width="240" alt="Sharat Acharja Mugdho" />
